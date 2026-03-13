@@ -1,0 +1,13 @@
+DOWNLOAD INSTRUCTIONS
+=====================
+1. Go to: https://kaggle.com/datasets/sunnysai12345/nse-future-and-options-dataset-3m
+2. Download the CSV file
+3. Rename it to:  fo_data.csv
+4. Place it in this data/ folder
+
+Expected CSV columns (exact uppercase from Kaggle):
+  INSTRUMENT, SYMBOL, EXPIRY_DT, STRIKE_PR, OPTION_TYP,
+  OPEN, HIGH, LOW, CLOSE, SETTLE_PR,
+  CONTRACTS, VAL_INLAKH, OPEN_INT, CHG_IN_OI, TIMESTAMP
+
+The script will automatically add an EXCHANGE column (defaults to NSE).
